@@ -1,6 +1,6 @@
-# 大腸息肉判讀測驗 Colon Polyp Quiz
+# 大腸息肉形態判讀測驗 Colon Polyp Morphology Quiz
 
-給消化科 fellow 的內視鏡影像判讀測驗。**194 題，每一題都配真實內視鏡影像**，
+給消化科 fellow 的內視鏡影像判讀測驗。**66 題，每一題都配真實內視鏡影像**，
 答完立刻出現中文解說。題目與選項用英文（維持專有名詞），解說用中文。
 
 ### 👉 <https://wenfenghsu.github.io/colon-polyp-quiz/>
@@ -9,15 +9,14 @@
 
 ---
 
-## 三個主題
+## 內容
 
-| 主題 | 題數 | 在問什麼 |
+判讀病灶的**外形**，共 66 題：
+
+| 題型 | 題數 | 內容 |
 |---|---:|---|
-| [形態判讀 Morphology](morphology.html) | 66 | Paris classification 與 LST 分類 |
-| [光學診斷 Diagnosis](diagnosis.html) | 63 | 由 Kudo pit pattern 與 JNET 推斷病理 |
-| [處理策略 Management](management.html) | 65 | 冷切 / EMR / 分片 EMR / ESD / 外科，以及侵犯風險 |
-
-三個頁面各自獨立，錯題本分開記錄。
+| Paris 分類 | 38 | Is / IIa / IIc / IIa+IIc / Is+IIc |
+| LST 分類 | 28 | 先判 granular / non-granular，再定亞型 |
 
 ### Paris 與 LST 不並行
 
@@ -26,17 +25,20 @@
 - 0-II 家族（IIa / IIa+Is / IIa+IIc）且 **≥1 cm** → **只問 LST**
 - Is 與 <1 cm 的病灶 → **只問 Paris**
 
-LST 題分兩步驟：先判有沒有顆粒（LST-G / LST-NG），再定亞型。
+有柄（Ip）與亞有柄（Isp）病灶不列入形態判讀。
 
 ## 功能
 
-- 選題數（10 / 20 / 40 / 80 / 全部）
+- 選題數（10 / 20 / 40 / 全部）
 - 答完顯示正解 + 中文解說 + 病灶的原始資料（位置、大小、pit、JNET）
 - 點圖可放大
 - 結算頁按題型列出正確率
 - 錯題自動累積，可以只練錯題（答對就移出錯題本）
 - 鍵盤：`1`–`4` 選答案、`Enter` 下一題
 - 完全離線運作（影像內嵌在 HTML 裡）
+
+> 光學診斷（pit pattern / JNET）與處理策略（EMR / ESD / 外科）兩個主題已完成，
+> 待複核後再上線。
 
 ## 影像來源與授權
 
